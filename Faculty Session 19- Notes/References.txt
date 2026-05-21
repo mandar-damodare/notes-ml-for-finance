@@ -1,0 +1,3 @@
+https://portfoliooptimizationbook.com/book/15.3-pairs-trading-overview.html
+https://medium.com/@kaichong.wang/statistical-arbitrage-1-pairs-trading-with-robust-kalman-filter-and-hidden-markov-model-62d0a1a0e4ae
+https://www.kaggle.com/code/sathyanarayanrao89/statistical-arbitrage-a-pairs-trading-strategy
